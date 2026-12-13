@@ -1,0 +1,51 @@
+﻿book_id,book_name,author,language,genre,description,rating
+B001,The Alchemist,Paulo Coelho,English,Adventure,A young shepherd travels in search of a treasure and learns about his dreams.,4.4
+B002,Pride and Prejudice,Jane Austen,English,Romance,"A classic novel about love, family, manners, and social expectations.",4.5
+B003,To Kill a Mockingbird,Harper Lee,English,Fiction,"A story about justice, empathy, and childhood in the American South.",4.6
+B004,The Hobbit,J. R. R. Tolkien,English,Fantasy,Bilbo Baggins joins a journey to reclaim a lost dwarf kingdom.,4.7
+B005,Animal Farm,George Orwell,English,Political Fiction,Farm animals create their own society in this political allegory.,4.2
+B006,Balyakalasakhi,Vaikom Muhammad Basheer,Malayalam,Romance,A moving story of love and hardship centered on Majeed and Suhra.,4.5
+B007,Pathummayude Aadu,Vaikom Muhammad Basheer,Malayalam,Humour,A humorous account of family life and a mischievous goat.,4.4
+B008,Chemmeen,Thakazhi Sivasankara Pillai,Malayalam,Fiction,"A novel about love, fishing-community life, and traditional beliefs.",4.3
+B009,Khasakkinte Ithihasam,O. V. Vijayan,Malayalam,Literary Fiction,A landmark Malayalam novel set in the village of Khasak.,4.5
+B010,Randamoozham,M. T. Vasudevan Nair,Malayalam,Mythological Fiction,The Mahabharata is retold through the perspective of Bhima.,4.6
+B011,Ponniyin Selvan,Kalki Krishnamurthy,Tamil,Historical Fiction,A historical adventure set in the Chola kingdom.,4.7
+B012,Silappatikaram,Ilango Adigal,Tamil,Epic,"An ancient Tamil epic about Kannagi, Kovalan, and justice.",4.5
+B013,Thirukkural,Thiruvalluvar,Tamil,Poetry / Ethics,"A classic collection of couplets on virtue, wealth, and love.",4.8
+B014,Sivagamiyin Sabatham,Kalki Krishnamurthy,Tamil,Historical Fiction,A historical novel set during the Pallava period.,4.5
+B015,Parthiban Kanavu,Kalki Krishnamurthy,Tamil,Historical Fiction,A story of a king's dream and the future of his kingdom.,4.3
+B016,Norwegian Wood,Haruki Murakami,Japanese,Literary Fiction,"A reflective novel about memory, love, and loss.",4.2
+B017,Kafka on the Shore,Haruki Murakami,Japanese,Magical Realism,"Two unusual journeys unfold through dreams, memory, and mystery.",4.3
+B018,The Tale of Genji,Murasaki Shikibu,Japanese,Classic Literature,A classic courtly tale following the life and relationships of Genji.,4.5
+B019,Kokoro,Natsume Soseki,Japanese,Literary Fiction,"A novel exploring friendship, isolation, guilt, and changing generations.",4.3
+B020,No Longer Human,Osamu Dazai,Japanese,Literary Fiction,A novel about alienation and a struggle to connect with society.,4.2
+B021,1984,George Orwell,English,Dystopian Fiction,"A dystopian novel about surveillance, control, and individual freedom.",4.5
+B022,Jane Eyre,Charlotte Bronte,English,Classic Fiction,An orphaned girl grows into an independent woman while facing hardship and love.,4.4
+B023,The Great Gatsby,F. Scott Fitzgerald,English,Classic Fiction,"A story of wealth, ambition, love, and the American Dream.",4.3
+B024,The Little Prince,Antoine de Saint-Exupery,English,Fable,"A young prince explores friendship, love, and the meaning of life.",4.6
+B025,The Old Man and the Sea,Ernest Hemingway,English,Literary Fiction,An aging fisherman's struggle with a giant fish becomes a story of courage.,4.2
+B026,Harry Potter and the Philosopher's Stone,J. K. Rowling,English,Fantasy,A young boy discovers he is a wizard and enters a magical school.,4.7
+B027,The Secret Garden,Frances Hodgson Burnett,English,Children's Fiction,A lonely girl discovers a hidden garden and helps it bloom again.,4.4
+B028,Around the World in Eighty Days,Jules Verne,English,Adventure,A traveller attempts to circle the world within eighty days.,4.3
+B029,Aadujeevitham,Benyamin,Malayalam,Literary Fiction,A migrant worker faces isolation and hardship in a desert.,4.6
+B030,Oru Desathinte Katha,S. K. Pottekkatt,Malayalam,Literary Fiction,A novel that recalls the people and changing life of a village.,4.5
+B031,Manju,M. T. Vasudevan Nair,Malayalam,Literary Fiction,"A quiet novel exploring loneliness, memory, and human relationships.",4.2
+B032,Naalukettu,M. T. Vasudevan Nair,Malayalam,Family Fiction,A young boy experiences family conflict and social change in a traditional household.,4.4
+B033,Ente Katha,Kamala Das,Malayalam,Autobiography,An autobiographical work reflecting on the author's life and experiences.,4.1
+B034,Mayyazhippuzhayude Theerangalil,M. Mukundan,Malayalam,Historical Fiction,A novel depicting life and social change in Mahé.,4.4
+B035,Verukal,Malayattoor Ramakrishnan,Malayalam,Literary Fiction,"A novel about family roots, identity, and belonging.",4.2
+B036,Kallikattu Ithikasam,Vairamuthu,Tamil,Literary Fiction,A novel portraying a rural community displaced by a development project.,4.4
+B037,Sivagamiyin Sabatham - Part 2,Kalki Krishnamurthy,Tamil,Historical Fiction,The continuing historical tale of Sivagami and the Pallava kingdom.,4.4
+B038,Alai Osai,Kalki Krishnamurthy,Tamil,Historical Fiction,A novel set against the social and political changes surrounding India's independence.,4.5
+B039,Kadal Pura,Sandilyan,Tamil,Historical Adventure,"A historical sea adventure involving trade, travel, and royal power.",4.3
+B040,Thanneer,Ashokamitran,Tamil,Literary Fiction,A novel depicting everyday struggles in a city facing water scarcity.,4.1
+B041,Paarthiban Kanavu,Kalki Krishnamurthy,Tamil,Historical Fiction,A historical tale about a king's dream and his son's mission.,4.3
+B042,Amma Vandhaal,Thi. Janakiraman,Tamil,Literary Fiction,"A novel exploring family, tradition, and personal choices.",4.2
+B043,Botchan,Natsume Soseki,Japanese,Classic Fiction,A young teacher faces comic challenges at a school in rural Japan.,4.2
+B044,The Wind-Up Bird Chronicle,Haruki Murakami,Japanese,Magical Realism,A man's search for his missing wife leads into strange events and memories.,4.3
+B045,Kitchen,Banana Yoshimoto,Japanese,Literary Fiction,A young woman finds comfort and connection after experiencing loss.,4.2
+B046,Snow Country,Yasunari Kawabata,Japanese,Literary Fiction,A novel about a complex relationship in a remote hot-spring town.,4.1
+B047,The Makioka Sisters,Junichiro Tanizaki,Japanese,Family Fiction,A family navigates tradition and social change in pre-war Japan.,4.4
+B048,The Housekeeper and the Professor,Yoko Ogawa,Japanese,Literary Fiction,A housekeeper and her son form a bond with a professor whose memory lasts only briefly.,4.4
+B049,Convenience Store Woman,Sayaka Murata,Japanese,Contemporary Fiction,A woman questions social expectations while working at a convenience store.,4.1
+B050,The Travelling Cat Chronicles,Hiro Arikawa,Japanese,Contemporary Fiction,A man and his cat travel across Japan and revisit important relationships.,4.5

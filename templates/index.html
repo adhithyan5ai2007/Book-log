@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book-Log</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>📚 BOOK-LOG</h1>
+    <p>Discover Your Next Favourite Book</p>
+</header>
+
+<div class="container">
+
+    <h2>Find Your Books</h2>
+
+    <form method="GET">
+        <input type="text" name="search"
+               placeholder="Search book or author..."
+               value="{{ search }}">
+
+        <select name="language">
+            <option value="">All Languages</option>
+            {% for lang in ["English", "Malayalam", "Tamil", "Japanese"] %}
+            <option value="{{ lang }}"
+                {% if language == lang %}selected{% endif %}>
+                {{ lang }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Search</button>
+    </form>
+
+    <h2>Available Books ({{ books|length }})</h2>
+
+    <div class="books">
+        {% for book in books %}
+        <div class="book">
+            <h3>{{ book.book_name }}</h3>
+            <p>Author: {{ book.author }}</p>
+            <p>Language: {{ book.language }}</p>
+            <p>Genre: {{ book.genre }}</p>
+            <p>Rating: ⭐ {{ book.rating }}</p>
+            <p>{{ book.description }}</p>
+        </div>
+        {% else %}
+        <p>No books found.</p>
+        {% endfor %}
+    </div>
+
+</div>
+
+<footer>
+    <p>Book-Log AI Book Recommendation System</p>
+</footer>
+
+</body>
+</html>
