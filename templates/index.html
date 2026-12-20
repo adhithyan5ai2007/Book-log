@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Book-Log</title>
+    <title>Book-Log AI</title>
     <link rel="stylesheet"
     href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -10,7 +10,7 @@
 
 <header>
     <h1>📚 BOOK-LOG</h1>
-    <p>Discover Your Next Favourite Book</p>
+    <p>AI Based Book Recommendation System</p>
 </header>
 
 <div class="container">
@@ -35,6 +35,45 @@
         <button type="submit">Search</button>
     </form>
 
+    <hr>
+
+    <h2>🤖 AI Book Recommendation</h2>
+
+    <form method="GET">
+        <select name="book_id" required>
+            <option value="">Select a book</option>
+
+            {% for book in all_books %}
+            <option value="{{ book.book_id }}"
+                {% if book_id == book.book_id %}selected{% endif %}>
+                {{ book.book_name }} ({{ book.language }})
+            </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Recommend Books</button>
+    </form>
+
+    {% if selected_book %}
+        <h3>Books similar to {{ selected_book.book_name }}</h3>
+
+        <div class="books">
+            {% for book in recommendations %}
+            <div class="book">
+                <h3>{{ book.book_name }}</h3>
+                <p>Author: {{ book.author }}</p>
+                <p>Language: {{ book.language }}</p>
+                <p>Genre: {{ book.genre }}</p>
+                <p>Similarity: {{ book.similarity }}%</p>
+            </div>
+            {% else %}
+            <p>No recommendations available.</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <hr>
+
     <h2>Available Books ({{ books|length }})</h2>
 
     <div class="books">
@@ -55,7 +94,7 @@
 </div>
 
 <footer>
-    <p>Book-Log AI Book Recommendation System</p>
+    <p>Book-Log | AI & ML Mini Project</p>
 </footer>
 
 </body>
